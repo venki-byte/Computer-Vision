@@ -33,8 +33,8 @@ A real-time computer vision application that allows users to switch between 13 d
 
 1. Clone Repository
 bash
-git clone https://github.com/venki-byte/Computer-Vision/blob/main/Filter-Changing-By-HandSigns/code.py
-cd hand-gesture-filter-switch
+git clone git clone https://github.com/venki-byte/Computer-Vision.git
+cd Filter-Changing-By-HandSigns
 
 2. Create Virtual Environment
 bash
@@ -239,3 +239,4 @@ if len(results.multi_hand_landmarks) == 2:
     Peace sign (2 fingers up)
     Thumbs up/down
     Distance between hands
+
